@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://binap.ru/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://binap.ru/stati/nalogovoe-uvedomlenie-do-1-dekabrya-2026.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://binap.ru/img/cover/nalogovoe-uvedomlenie-2026.png</image:loc></image:image></url>
+<url><loc>https://binap.ru/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://binap.ru/stati/ndfl-3-dekabrya-2026-uvedomlenie.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://binap.ru/img/cover/ndfl-3-dekabrya-2026.png</image:loc></image:image></url>
+<url><loc>https://binap.ru/stati/kak-sverit-sertifikat-ili-deklaraciyu.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://binap.ru/img/cover/kak-sverit-sertifikat-ili-deklaraciyu.svg</image:loc></image:image></url>
+<url><loc>https://binap.ru/stati/voronka-onlajn-shkoly-stoimost-uchenika.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://binap.ru/img/cover/voronka-onlajn-shkoly-stoimost-uchenika.svg</image:loc></image:image></url>
+<url><loc>https://binap.ru/stati/akt-priemki-rabot-kak-podgotovit.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://binap.ru/img/cover/akt-priemki-rabot-kak-podgotovit.svg</image:loc></image:image></url>
+<url><loc>https://binap.ru/stati/turagentstvo-samostoyatelno-ili-franshiza-raschet.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://binap.ru/img/cover/turagentstvo-samostoyatelno-ili-franshiza-raschet.svg</image:loc></image:image></url>
+<url><loc>https://binap.ru/stati/crm-dlya-agentstva-nedvizhimosti-chto-sravnit.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://binap.ru/img/cover/crm-dlya-agentstva-nedvizhimosti-chto-sravnit.svg</image:loc></image:image></url>
+<url><loc>https://binap.ru/stati/nalogovoe-uvedomlenie-do-1-dekabrya-2026.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://binap.ru/img/cover/nalogovoe-uvedomlenie-2026.png</image:loc></image:image></url>
 <url><loc>https://binap.ru/stati/vtoraya-tochka-pvz-kak-poschitat.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://binap.ru/img/cover/vtoraya-tochka-pvz-kak-poschitat.svg</image:loc></image:image></url>
 <url><loc>https://binap.ru/stati/dengi-na-franshizu-kak-sravnit.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://binap.ru/img/cover/dengi-na-franshizu-kak-sravnit.svg</image:loc></image:image></url>
 <url><loc>https://binap.ru/stati/partnerskaya-set-dlya-sajta-kak-vybrat.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://binap.ru/img/cover/partnerskaya-set-dlya-sajta-kak-vybrat.svg</image:loc></image:image></url>
@@ -33,11 +39,11 @@
 <url><loc>https://binap.ru/vebmasteram/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://binap.ru/masteram/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://binap.ru/obshchepitu/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://binap.ru/importeram/</loc><lastmod>2026-11-20</lastmod></url>
-<url><loc>https://binap.ru/onlajn-shkolam/</loc><lastmod>2026-11-18</lastmod></url>
-<url><loc>https://binap.ru/podryadchikam/</loc><lastmod>2026-11-19</lastmod></url>
-<url><loc>https://binap.ru/turagentstvam/</loc><lastmod>2026-11-18</lastmod></url>
-<url><loc>https://binap.ru/agentstvam-nedvizhimosti/</loc><lastmod>2026-11-18</lastmod></url>
+<url><loc>https://binap.ru/importeram/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://binap.ru/onlajn-shkolam/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://binap.ru/podryadchikam/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://binap.ru/turagentstvam/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://binap.ru/agentstvam-nedvizhimosti/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://binap.ru/taksoparkam/</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://binap.ru/strahovym-agentam/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://binap.ru/kadrovym-agentstvam/</loc><lastmod>2026-11-19</lastmod></url>
@@ -73,7 +79,7 @@
 <url><loc>https://binap.ru/dlya-kogo/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://binap.ru/rubrika/chto-pomenyalos.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://binap.ru/rubrika/posschitali.html</loc><lastmod>2026-11-20</lastmod></url>
-<url><loc>https://binap.ru/rubrika/kak-sdelat.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://binap.ru/rubrika/kak-sdelat.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://binap.ru/rubrika/razbor-oshibki.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://binap.ru/rubrika/instrument.html</loc><lastmod>2026-10-12</lastmod></url>
 <url><loc>https://binap.ru/rubrika/kolonka.html</loc><lastmod>2026-09-28</lastmod></url>
@@ -240,7 +246,7 @@
 <url><loc>https://binap.ru/stati/avans-usn-9-mesyacev-28-oktyabrya.html</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://binap.ru/img/cover/avans-usn-9-mesyacev-28-oktyabrya.png</image:loc></image:image></url>
 <url><loc>https://binap.ru/stati/samozanyatye-60-chasov-platformy.html</loc><lastmod>2026-11-06</lastmod><image:image><image:loc>https://binap.ru/img/cover/samozanyatye-60-chasov-platformy.png</image:loc></image:image></url>
 <url><loc>https://binap.ru/stati/shtraf-prosrochka-markirovka.html</loc><lastmod>2026-11-01</lastmod><image:image><image:loc>https://binap.ru/img/cover/shtraf-prosrochka-markirovka.png</image:loc></image:image></url>
-<url><loc>https://binap.ru/stati/dosrochnye-uvedomleniya-ndfl-vznosy.html</loc><lastmod>2026-12-01</lastmod><image:image><image:loc>https://binap.ru/img/cover/dosrochnye-uvedomleniya-ndfl-vznosy.png</image:loc></image:image></url>
+<url><loc>https://binap.ru/stati/dosrochnye-uvedomleniya-ndfl-vznosy.html</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://binap.ru/img/cover/dosrochnye-uvedomleniya-ndfl-vznosy.png</image:loc></image:image></url>
 <url><loc>https://binap.ru/stati/zakon-o-platformah-1-oktyabrya.html</loc><lastmod>2026-11-20</lastmod><image:image><image:loc>https://binap.ru/img/cover/zakon-o-platformah-1-oktyabrya.png</image:loc></image:image></url>
 <url><loc>https://binap.ru/stati/markirovka-samozanyatye-1-oktyabrya.html</loc><lastmod>2026-10-31</lastmod><image:image><image:loc>https://binap.ru/img/cover/markirovka-samozanyatye-1-oktyabrya.png</image:loc></image:image></url>
 <url><loc>https://binap.ru/stati/nds-dlyashchiesya-dogovory-1-oktyabrya.html</loc><lastmod>2026-11-07</lastmod><image:image><image:loc>https://binap.ru/img/cover/nds-dlyashchiesya-dogovory-1-oktyabrya.png</image:loc></image:image></url>
